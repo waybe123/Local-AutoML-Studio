@@ -1,0 +1,7 @@
+runs/
+*.exe
+__pycache__/
+*.zip
+*.pyc
+.env
+

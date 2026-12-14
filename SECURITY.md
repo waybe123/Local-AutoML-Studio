@@ -1,0 +1,1 @@
+Use trusted local input and a private writable directory. Runs include input data and predictions in plaintext. Keep the session URL private. Close with Exit. Never expose the server through a proxy. No model pickle import is supported. Treat exported CSV as data and disable spreadsheet formula interpretation. Report issues privately to the maintainer.
